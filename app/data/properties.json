@@ -1,0 +1,243 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Luxury Heights Colombo",
+      "location": "Colombo 07",
+      "city": "Colombo",
+      "deliveryDate": "Dec 2025",
+      "price": "LKR 25M",
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop",
+      "type": "new-project",
+      "propertyType": "Apartment",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1200
+    },
+    {
+      "id": 2,
+      "name": "Ocean View Residences",
+      "location": "Galle",
+      "city": "Galle",
+      "deliveryDate": "Mar 2026",
+      "price": "LKR 18M",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=300&fit=crop",
+      "type": "new-project",
+      "propertyType": "Apartment",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 950
+    },
+    {
+      "id": 3,
+      "name": "Hill Country Villas",
+      "location": "Kandy",
+      "city": "Kandy",
+      "deliveryDate": "Jun 2025",
+      "price": "LKR 22M",
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=300&fit=crop",
+      "type": "new-project",
+      "propertyType": "Villa",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2500
+    },
+    {
+      "id": 4,
+      "name": "Beachfront Apartments",
+      "location": "Negombo",
+      "city": "Negombo",
+      "deliveryDate": "Sep 2025",
+      "price": "LKR 15M",
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&h=300&fit=crop",
+      "type": "new-project",
+      "propertyType": "Apartment",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 650
+    },
+    {
+      "id": 5,
+      "name": "Northern Gateway",
+      "location": "Jaffna",
+      "city": "Jaffna",
+      "deliveryDate": "Dec 2024",
+      "price": "LKR 12M",
+      "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=400&h=300&fit=crop",
+      "type": "new-project",
+      "propertyType": "Apartment",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 850
+    },
+    {
+      "id": 6,
+      "name": "Modern Living Complex",
+      "location": "Colombo 05",
+      "city": "Colombo",
+      "deliveryDate": "Apr 2025",
+      "price": "LKR 20M",
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&h=300&fit=crop",
+      "type": "new-project",
+      "propertyType": "Apartment",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1100
+    },
+    {
+      "id": 7,
+      "name": "Heritage Homes",
+      "location": "Colombo 07",
+      "city": "Colombo",
+      "price": "LKR 35M",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Villa",
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3500
+    },
+    {
+      "id": 8,
+      "name": "Garden City Apartments",
+      "location": "Kandy",
+      "city": "Kandy",
+      "price": "LKR 28M",
+      "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Apartment",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 1800
+    },
+    {
+      "id": 9,
+      "name": "Coastal Living",
+      "location": "Galle",
+      "city": "Galle",
+      "price": "LKR 30M",
+      "image": "https://images.unsplash.com/photo-1600566753190-17f63ba28474?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Villa",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2800
+    },
+    {
+      "id": 10,
+      "name": "Sunset Townhouses",
+      "location": "Colombo 03",
+      "city": "Colombo",
+      "price": "LKR 24M",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Townhouse",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2000
+    },
+    {
+      "id": 11,
+      "name": "Palm Beach Penthouse",
+      "location": "Colombo 04",
+      "city": "Colombo",
+      "price": "LKR 45M",
+      "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Penthouse",
+      "beds": 4,
+      "baths": 4,
+      "sqft": 3200
+    },
+    {
+      "id": 12,
+      "name": "Lakeside Duplex",
+      "location": "Kandy",
+      "city": "Kandy",
+      "price": "LKR 32M",
+      "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Duplex",
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3000
+    },
+    {
+      "id": 13,
+      "name": "Prime Land Plot",
+      "location": "Colombo 05",
+      "city": "Colombo",
+      "price": "LKR 40M",
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Land",
+      "sqft": 15000
+    },
+    {
+      "id": 14,
+      "name": "Riverside Villas",
+      "location": "Galle",
+      "city": "Galle",
+      "price": "LKR 26M",
+      "image": "https://images.unsplash.com/photo-1600566753190-17f63ba28474?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Villa",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2200
+    },
+    {
+      "id": 15,
+      "name": "Urban Apartments",
+      "location": "Colombo 06",
+      "city": "Colombo",
+      "price": "LKR 16M",
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop",
+      "type": "featured",
+      "propertyType": "Apartment",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 900
+    }
+  ],
+  "localities": [
+    {
+      "name": "Colombo 07",
+      "averagePrice": "LKR 45M",
+      "rating": 4.8,
+      "propertyCount": 156,
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=300&h=200&fit=crop"
+    },
+    {
+      "name": "Nugegoda",
+      "averagePrice": "LKR 18M",
+      "rating": 4.5,
+      "propertyCount": 89,
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300&h=200&fit=crop"
+    },
+    {
+      "name": "Kandy City",
+      "averagePrice": "LKR 22M",
+      "rating": 4.6,
+      "propertyCount": 67,
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=200&fit=crop"
+    },
+    {
+      "name": "Mount Lavinia",
+      "averagePrice": "LKR 25M",
+      "rating": 4.7,
+      "propertyCount": 43,
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=300&h=200&fit=crop"
+    },
+    {
+      "name": "Battaramulla",
+      "averagePrice": "LKR 20M",
+      "rating": 4.4,
+      "propertyCount": 78,
+      "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=300&h=200&fit=crop"
+    }
+  ]
+}
+
+
+
